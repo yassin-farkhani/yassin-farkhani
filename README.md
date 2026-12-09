@@ -35,4 +35,4 @@ Aplicación web que traduce el precio de cualquier compra a las horas de trabajo
 
 ## Contacto
 
-[Portfolio](https://yassin-farkhani.github.io) · [LinkedIn](https://www.linkedin.com/in/yassin-farkhani/)
+[Portfolio](https://yassin-farkhani.dev) · [LinkedIn](https://www.linkedin.com/in/yassin-farkhani/)
