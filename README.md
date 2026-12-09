@@ -4,21 +4,21 @@ Estudiante de último curso de Ingeniería Informática en la Universidad de Hue
 
 ## Ahora mismo
 
-- Desarrollando **[LinuxGuard](https://github.com/ysssssn/linuxguard)**, mi Trabajo Fin de Grado: una herramienta de detección de comportamiento malicioso en procesos Linux.
+- Desarrollando **[LinuxGuard](https://github.com/yassin-farkhani/linuxguard)**, mi Trabajo Fin de Grado: una herramienta de detección de comportamiento malicioso en procesos Linux.
 - Terminando el grado, con el objetivo de especializarme en ciberseguridad a través de un máster y proyectos prácticos.
 - **Abierto a prácticas y oportunidades de empleo**, especialmente en ciberseguridad, sistemas o desarrollo. Puedes escribirme por [LinkedIn](https://www.linkedin.com/in/yassin-farkhani/).
 
 ## Proyectos
 
-**[LinuxGuard](https://github.com/ysssssn/linuxguard)** · *TFG, en desarrollo*\
+**[LinuxGuard](https://github.com/yassin-farkhani/linuxguard)** · *TFG, en desarrollo*\
 Monitorización en tiempo real de procesos en Linux que detecta actividad anómala y genera alertas estructuradas por severidad, con reglas alineadas con MITRE ATT&CK.\
 `C` `Python` `Linux Audit` `ptrace`
 
-**[custom-malloc](https://github.com/ysssssn/custom-malloc)**\
+**[custom-malloc](https://github.com/yassin-farkhani/custom-malloc)**\
 Implementación propia de `malloc` y `free` sobre `sbrk`, con alineación de memoria, división de bloques y fusión de bloques libres para reducir la fragmentación.\
 `C++` `Make`
 
-**[is-it-worth-it](https://github.com/ysssssn/is-it-worth-it)**\
+**[is-it-worth-it](https://github.com/yassin-farkhani/is-it-worth-it)**\
 Aplicación web que traduce el precio de cualquier compra a las horas de trabajo que te cuesta pagarla.\
 `JavaScript` `HTML/CSS` `Flask`
 
@@ -35,4 +35,4 @@ Aplicación web que traduce el precio de cualquier compra a las horas de trabajo
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/yassin-farkhani/)
+[Portfolio](https://yassin-farkhani.github.io) · [LinkedIn](https://www.linkedin.com/in/yassin-farkhani/)
