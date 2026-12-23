@@ -32,7 +32,7 @@ Aplicación web que traduce el precio de cualquier compra a las horas de trabajo
 Una aplicación que he creado para usarla yo mismo. La publico para que se pueda ver cómo diseño, organizo y documento un proyecto de principio a fin.
 
 **[Mova](https://github.com/yassin-farkhani/mova)**\
-Biblioteca y reproductor de películas y series para Windows, con una pantalla de inicio de estilo consola. Lee una carpeta local, obtiene datos y pósters de TMDB, agrupa sagas y temporadas y reproduce los vídeos en su propia ventana con mpv, retomándolos donde se dejaron. Todo se puede corregir desde la aplicación sin modificar nunca los archivos.\
+Biblioteca y reproductor de películas y series para Windows, con una pantalla de inicio de estilo consola/dark aero. Lee una carpeta local, obtiene datos y pósters de TMDB, agrupa sagas y temporadas y reproduce los vídeos en su propia ventana con mpv, retomándolos donde se dejaron. Todo se puede corregir desde la aplicación sin modificar nunca los archivos.\
 `Rust` `Tauri` `Svelte` `TypeScript` `SQLite` `libmpv`
 
 ## Tecnologías
