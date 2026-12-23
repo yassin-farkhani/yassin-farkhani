@@ -5,8 +5,7 @@ Estudiante de último curso de Ingeniería Informática en la Universidad de Hue
 ## Ahora mismo
 
 - Desarrollando **[LinuxGuard](https://github.com/yassin-farkhani/linuxguard)**, mi Trabajo Fin de Grado: un sistema de detección de intrusiones para Linux.
-- Construyendo **[Keysniffer](https://github.com/yassin-farkhani/keysniffer)**, un detector de secretos filtrados en código e historial de Git.
-- En paralelo, dos aplicaciones de escritorio para uso propio: **[Onda](https://github.com/yassin-farkhani/onda)**, un reproductor de música, y **[Mova](https://github.com/yassin-farkhani/mova)**, una biblioteca de películas y series.
+- Manteniendo y mejorando **[Keysniffer](https://github.com/yassin-farkhani/keysniffer)**, un detector de secretos filtrados en código e historial de Git, y **[Mova](https://github.com/yassin-farkhani/mova)**, mi biblioteca de películas y series para Windows.
 - Terminando el grado, con el objetivo de especializarme en ciberseguridad a través de un máster y proyectos prácticos.
 - **Abierto a prácticas y oportunidades de empleo**, especialmente en ciberseguridad, sistemas o desarrollo. Puedes escribirme por [LinkedIn](https://www.linkedin.com/in/yassin-farkhani/).
 
@@ -16,7 +15,7 @@ Estudiante de último curso de Ingeniería Informática en la Universidad de Hue
 Sistema de detección de intrusiones para Linux, desarrollado desde cero. Su objetivo es monitorizar procesos en tiempo real, detectar actividad maliciosa y generar alertas por severidad, con reglas alineadas con MITRE ATT&CK.\
 `C` `Python` `Linux Audit` `MITRE ATT&CK`
 
-**[Keysniffer](https://github.com/yassin-farkhani/keysniffer)** · *en desarrollo*\
+**[Keysniffer](https://github.com/yassin-farkhani/keysniffer)**\
 Herramienta de línea de comandos que detecta secretos filtrados (claves de API, tokens, claves privadas) en el código, en los cambios preparados para commit y en todo el historial de Git. Combina reglas configurables con detección por entropía, permite registrar hallazgos ya conocidos y genera informes en texto, JSON o SARIF para GitHub code scanning, siempre con los secretos enmascarados.\
 `Python` `Git` `SARIF` `pytest`
 
@@ -28,17 +27,13 @@ Implementación propia de `malloc` y `free` sobre `sbrk`, con alineación de mem
 Aplicación web que traduce el precio de cualquier compra a las horas de trabajo que te cuesta pagarla.\
 `JavaScript` `HTML/CSS` `Flask`
 
-## Proyectos de uso personal
+## Proyecto de uso personal
 
-Aplicaciones que construyo para usarlas yo mismo a diario. Las publico para que se pueda ver cómo diseño, organizo y documento un proyecto de principio a fin.
+Una aplicación que he creado para usarla yo mismo. La publico para que se pueda ver cómo diseño, organizo y documento un proyecto de principio a fin.
 
-**[Onda](https://github.com/yassin-farkhani/onda)** · *en desarrollo*\
-Reproductor de música para Windows con estética cel-shaded. Reproduce mi biblioteca local en FLAC y MP3 con cola, modo aleatorio, repetición y playlists, detecta automáticamente las canciones nuevas y permite buscar y corregir datos sin modificar nunca los archivos. El objetivo es servir esa misma biblioteca al iPhone a través de un servidor compatible con Subsonic y Tailscale.\
-`Rust` `Tauri` `Svelte` `TypeScript` `SQLite`
-
-**[Mova](https://github.com/yassin-farkhani/mova)** · *en desarrollo*\
-Biblioteca y reproductor de películas y series para Windows, con una pantalla de inicio de estilo consola. Ya reproduce vídeo con mpv dentro de su propia ventana y con decodificación por hardware. Lo siguiente es la biblioteca: datos y pósters de TMDB, sagas y temporadas, de nuevo sin modificar nunca los archivos.\
-`Rust` `Tauri` `Svelte` `TypeScript` `libmpv`
+**[Mova](https://github.com/yassin-farkhani/mova)**\
+Biblioteca y reproductor de películas y series para Windows, con una pantalla de inicio de estilo consola. Lee una carpeta local, obtiene datos y pósters de TMDB, agrupa sagas y temporadas y reproduce los vídeos en su propia ventana con mpv, retomándolos donde se dejaron. Todo se puede corregir desde la aplicación sin modificar nunca los archivos.\
+`Rust` `Tauri` `Svelte` `TypeScript` `SQLite` `libmpv`
 
 ## Tecnologías
 
